@@ -8,6 +8,6 @@ It is committed to providing developers programming related to audio and video d
 
 ## Find US
 
-Website: [PixPark](https://www.pixpark.net)  
+Website: [PixPark](https://pixpark.net)  
 
 Mail To Us: [hello@pixpark.net](mailto:hello@pixpark.net)
